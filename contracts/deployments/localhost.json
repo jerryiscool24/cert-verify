@@ -1,0 +1,12 @@
+{
+  "network": "localhost",
+  "chainId": "31337",
+  "deployer": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "deployedAt": "2026-03-09T07:42:54.660Z",
+  "contracts": {
+    "CertificateRegistry": {
+      "address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "deployTx": "0x23380fccb37d64332b39e4b0e585bf5673b8c03d48c3160ef1828b11b39dc15c"
+    }
+  }
+}

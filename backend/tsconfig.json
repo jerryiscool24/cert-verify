@@ -1,0 +1,23 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "baseUrl": "./src",
+    "paths": {
+      "@routes/*":     ["routes/*"],
+      "@services/*":   ["services/*"],
+      "@middleware/*": ["middleware/*"],
+      "@db/*":         ["db/*"],
+      "@config/*":     ["config/*"],
+      "@utils/*":      ["utils/*"]
+    },
+    "strict": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true
+  },
+  "include": ["src/**/*"]
+}

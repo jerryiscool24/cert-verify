@@ -1,0 +1,12 @@
+{
+  "network": "amoy",
+  "chainId": "80002",
+  "deployer": "0x7d9b4d2b9e043b6bD6a3DB777Ce7f0f0beF487B2",
+  "deployedAt": "2026-03-09T07:44:30.802Z",
+  "contracts": {
+    "CertificateRegistry": {
+      "address": "0x8bc3B1Cbbe6ea73816331faE3e4A4C043Ee68067",
+      "deployTx": "0x242c5e58ebe200f5af422eb5004db4db497eda05adb1e0039287e369bb47e237"
+    }
+  }
+}
